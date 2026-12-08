@@ -1,0 +1,17 @@
+# Godot
+.godot/
+export_credentials.cfg
+
+# Build outputs (the web build in docs/ IS committed for GitHub Pages)
+builds/*
+!builds/.gdignore
+captures/
+
+# Secrets
+*.keystore
+*.jks
+*.pass
+
+# OS
+Thumbs.db
+.DS_Store

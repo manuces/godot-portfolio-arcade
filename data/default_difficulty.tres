@@ -1,0 +1,14 @@
+[gd_resource type="Resource" script_class="DifficultyCurve" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://data/difficulty_curve.gd" id="1_curve"]
+
+[resource]
+script = ExtResource("1_curve")
+start_speed = 560.0
+max_speed = 1250.0
+start_spawn_interval = 0.95
+min_spawn_interval = 0.46
+ramp_seconds = 90.0
+ease_curve = 0.6
+gem_chance = 0.4
+repeat_lane_chance = 0.3
